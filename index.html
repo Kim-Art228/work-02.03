@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>JS Lesson 3: Память и Формы</title>
+    <style>
+        body { font-family: 'Segoe UI', sans-serif; padding: 40px; background: #f0f2f5; display: flex; justify-content: center; align-items: center; }
+        .demo-section { background: white; padding: 20px; border-radius: 10px; margin-bottom: 30px; margin-top: 30px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); min-width: 400px; max-width: 500px; }
+        input { padding: 10px; margin-top: 5px; margin-bottom: 5px; width: 100%; box-sizing: border-box; border: 1px solid #ccc; border-radius: 4px; }
+        button { padding: 10px 15px; background: #007bff; color: white; border: none; border-radius: 4px; cursor: pointer; margin-top: 10px; }
+        .error { color: red; font-size: 12px; display: none; }
+        [type="submit"] {transition: background 0.3s; }
+
+    </style>
+</head>
+<body>
+    <div class="demo-welcome demo-section">
+        <h3 id="welcome-title">1. Приветствие (LocalStorage)</h3>
+        <input type="text" id="name-input" placeholder="Введите ваше новое имя">
+
+    </div>
+
+    <div class="registration-section demo-section">
+        <h3>Приветсвуем! Давайте познакомимся!</h3>
+        <form id="registration-form">
+            <input type="text" name="username" placeholder="Как мы можем к вам обращаться? (мин 3 симв)" minlength="3" required>
+            <input type="email" name="email" placeholder="Ваш Email пожалуйста" required>
+            <input type="password" name="password" id="password" placeholder="Ваш пароль (мин 8 симв)" minlength="8" required>
+            <input type="password" name="password2" id="password2" placeholder="Подтвердите пароль" required>
+            <p class="error" id="password-match-error">Пароли не совпадают!</p>
+            <button id="reg-name" type="submit">Зарегистрироваться</button>
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
